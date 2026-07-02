@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Right Place, Right Time — Belgian resources in one place</title>
+  <meta name="description" content="One page with the right official links for life in Belgium: migration, healthcare, LGBTQ+, legal aid, education, work, housing and more. In English, Nederlands, Français and العربية.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" id="brand-link">
+        <span class="brand-icon">🧭</span>
+        <span class="brand-text">
+          <strong>Right Place, Right Time</strong>
+          <small data-i18n="tagline">The right Belgian resources, in one place</small>
+        </span>
+      </a>
+      <nav class="lang-switch" aria-label="Language">
+        <button data-lang="en" class="active" lang="en">EN</button>
+        <button data-lang="nl" lang="nl">NL</button>
+        <button data-lang="fr" lang="fr">FR</button>
+        <button data-lang="ar" lang="ar">عربي</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="emergency-bar" role="note">
+    <div class="container">
+      <span data-i18n="emergencyBar">Emergency? Call <a href="tel:112"><strong>112</strong></a> · Police <a href="tel:101"><strong>101</strong></a> · On-call doctor <a href="tel:1733"><strong>1733</strong></a></span>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="hero">
+      <h1 data-i18n="heroTitle">Find the right source, fast.</h1>
+      <p data-i18n="heroText">Official and trusted links for life in Belgium — migration, healthcare, LGBTQ+ support, legal aid, education, work, housing and more. No noise, just the right place.</p>
+      <div class="search-wrap">
+        <input type="search" id="search" data-i18n-placeholder="searchPlaceholder" placeholder="Search: asylum, doctor, diploma, rent…" autocomplete="off" aria-label="Search resources">
+      </div>
+    </section>
+
+    <div class="filters">
+      <div class="chips" id="category-chips" role="group" aria-label="Categories"></div>
+      <div class="region-row">
+        <label for="region" data-i18n="regionLabel">Region:</label>
+        <select id="region">
+          <option value="all" data-i18n="allRegions">All regions</option>
+          <option value="federal"></option>
+          <option value="brussels"></option>
+          <option value="flanders"></option>
+          <option value="wallonia"></option>
+        </select>
+        <span class="count" id="count" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div id="results"></div>
+
+    <p class="no-results" id="no-results" hidden data-i18n="noResults">No results. Try a different word or category.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="disclaimer">This is an independent, open-source guide. Always check the official source for the latest rules. Found a broken link or missing resource?</p>
+      <p><a href="https://github.com/LinnIbrahim/rightplacerighttime" target="_blank" rel="noopener" data-i18n="contribute">Suggest a change on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="data/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
