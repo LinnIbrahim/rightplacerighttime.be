@@ -6,7 +6,7 @@ Finding reliable information in Belgium is hard: it's scattered across federal, 
 
 🌍 Available in **English · Nederlands · Français · العربية** (with right-to-left support).
 
-**Live site:** https://linnibrahim.github.io/rightplacerighttime/
+**Live site:** https://linnibrahim.github.io/rightplacerighttime.be/
 
 ## How it works
 
